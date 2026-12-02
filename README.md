@@ -90,20 +90,3 @@ I engineer **protocol-layer security for AI agents**, **production-grade agentic
 | **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_/_pgvector-1E293B?style=flat-square&logo=postgresql&logoColor=60A5FA) ![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=EF4444) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=2496ED) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=E2E8F0) ![C++](https://img.shields.io/badge/C_/_C++-1E293B?style=flat-square&logo=cplusplus&logoColor=60A5FA) |
 | **Frontend & Tooling** | ![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=A78BFA) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Linux](https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=FACC15) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032) |
 | **Observability & MLOps** | ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-1E293B?style=flat-square&logo=opentelemetry&logoColor=F5A800) ![Prometheus](https://img.shields.io/badge/Prometheus-1E293B?style=flat-square&logo=prometheus&logoColor=E6522C) ![Langfuse](https://img.shields.io/badge/Langfuse-1E293B?style=flat-square&logo=opentelemetry&logoColor=818CF8) ![MLflow](https://img.shields.io/badge/MLflow-1E293B?style=flat-square&logo=mlflow&logoColor=38BDF8) ![DVC](https://img.shields.io/badge/DVC-1E293B?style=flat-square&logo=dvc&logoColor=945DD6) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=2088FF) |
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=suyash-04&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=suyash-04&show_icons=true&hide_border=true&bg_color=00000000&title_color=0284C7&icon_color=4F46E5&text_color=334155" />
-    <img height="165" alt="Suyash Adhikari's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=suyash-04&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-04&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=CBD5E1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-04&layout=compact&hide_border=true&bg_color=00000000&title_color=0284C7&text_color=334155" />
-    <img height="165" alt="Suyash Adhikari's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-04&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=CBD5E1" />
-  </picture>
-</div>
